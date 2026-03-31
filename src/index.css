@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-safaricom-green: #49aa27;
+  --color-safaricom-light: #f0f9eb;
+  --color-safaricom-dark: #3a8a1f;
+  
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
